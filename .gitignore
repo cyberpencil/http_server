@@ -1,0 +1,27 @@
+# 依赖
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# 环境变量与密钥
+.env
+.env.local
+.env.*.local
+
+# 日志与临时文件
+*.log
+logs/
+tmp/
+dist/
+build/
+
+# 编辑器与系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 工具本地数据（不入库）
+.workbuddy/
